@@ -1,0 +1,9 @@
+.git
+.vercel
+node_modules
+*.zip
+*.md
+data.test.js
+public/app.js
+public/app.css
+public/*.woff2
